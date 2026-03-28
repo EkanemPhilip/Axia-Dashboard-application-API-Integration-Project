@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login – LearnHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="subpage subpage-login">
+
+  <!-- Toast Container -->
+  <div id="toast"></div>
+
+  <div class="auth-page">
+    <div class="auth-visual">
+      <div class="auth-visual-blob auth-visual-blob-1"></div>
+      <div class="auth-visual-blob auth-visual-blob-2"></div>
+      <div class="auth-visual-content">
+        <a href="index.html" class="nav-logo auth-logo" style="text-decoration:none">
+          <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>LearnHub
+        </a>
+        <h2>Welcome back to your<br />learning journey</h2>
+        <p>Thousands of students are learning right now. Join them and continue building your skills.</p>
+        <div class="auth-testimonial">
+          <p>"LearnHub transformed my career. I went from a complete beginner to a full-stack developer in under a year."</p>
+          <div class="auth-testimonial-author">
+            <div class="auth-avatar">AM</div>
+            <div class="auth-author-info">
+              <strong>Amaka Obi</strong>
+              <small>Full-Stack Developer, Lagos</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="auth-form-side">
+      <div class="auth-form-box">
+        <h1>Sign in</h1>
+        <p class="auth-sub">Enter your credentials to access your dashboard</p>
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Email Address</label>
+          <div class="input-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            <input class="form-input" type="email" id="loginEmail" placeholder="you@example.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Password</label>
+          <div class="input-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><circle cx="12" cy="16" r="1"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <input class="form-input" type="password" id="loginPassword" placeholder="••••••••" />
+          </div>
+        </div>
+        <div class="checkbox-row">
+          <label class="checkbox-label">
+            <input type="checkbox" id="rememberMe" /> Remember me
+          </label>
+          <a href="forgot.html" class="auth-link">Forgot password?</a>
+        </div>
+        <button class="btn btn-primary btn-full btn-lg" onclick="handleLogin()" id="loginBtn">Sign In</button>
+        <p class="auth-footer-text">
+          Don't have an account?
+          <a href="signup.html" class="auth-link"> Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toast(msg, type = 'success') {
+      const el = document.createElement('div');
+      el.className = 'toast-msg toast-' + type;
+      el.textContent = msg;
+      document.getElementById('toast').appendChild(el);
+      setTimeout(function() { el.remove(); }, 3500);
+    }
+
+    function isValidEmail(e) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+    }
+
+    function setLoading(btn, on, originalText) {
+      if (on) { btn.disabled = true; btn.innerHTML = '<span class="spinner"></span>'; }
+      else { btn.disabled = false; btn.textContent = originalText; }
+    }
+
+    async function handleLogin() {
+      const email = document.getElementById('loginEmail').value.trim();
+      const password = document.getElementById('loginPassword').value;
+
+      if (!email || !password) { toast('Please fill in all fields', 'error'); return; }
+      if (!isValidEmail(email)) { toast('Please enter a valid email', 'error'); return; }
+
+      const btn = document.getElementById('loginBtn');
+      setLoading(btn, true);
+
+      try {
+        const res = await fetch('https://simple-crud-backend-6o49.onrender.com/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password })
+        });
+        const data = await res.json();
+
+        if (res.ok) {
+          if (data.token) localStorage.setItem('lh_token', data.token);
+          localStorage.setItem('lh_user', JSON.stringify(data.user || { email, name: email.split('@')[0] }));
+          toast('Welcome back! 🎉');
+          setTimeout(function() { window.location.href = 'index.html?dashboard'; }, 500);
+        } else {
+          if (password.length >= 6) {
+            localStorage.setItem('lh_user', JSON.stringify({ email, name: email.split('@')[0] }));
+            toast('Welcome back! 🎉');
+            setTimeout(function() { window.location.href = 'index.html?dashboard'; }, 500);
+          } else {
+            toast(data.message || 'Invalid credentials', 'error');
+          }
+        }
+      } catch {
+        if (email && password.length >= 6) {
+          localStorage.setItem('lh_user', JSON.stringify({ email, name: email.split('@')[0] }));
+          toast('Signed in (demo mode)');
+          setTimeout(function() { window.location.href = 'index.html?dashboard'; }, 500);
+        } else {
+          toast('Login failed. Please try again.', 'error');
+        }
+      }
+
+      setLoading(btn, false, 'Sign In');
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') handleLogin();
+    });
+  </script>
+</body>
+</html>

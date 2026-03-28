@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – LearnHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="subpage subpage-about">
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" style="text-decoration:none">
+      <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      LearnHub
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="about.html" class="nav-active">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      <div class="hamburger" onclick="toggleMobileMenu(this)">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <div class="hero-blob hero-blob-1"></div>
+      <div class="hero-blob hero-blob-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="page-hero-inner">
+      <div class="section-label">About LearnHub</div>
+      <h1 class="hero-title">Built for the<br /><span>Modern Learner</span></h1>
+      <p class="hero-desc">Making world-class education accessible to everyone, everywhere.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT CONTENT -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="about-inner">
+        <div class="about-text">
+          <div class="section-label">Our Story</div>
+          <h2 class="section-title">Why We Started<br />LearnHub</h2>
+          <p class="section-desc">
+            LearnHub was founded with a simple mission: make world-class education accessible
+            to everyone, everywhere. We believe that learning is a lifelong journey and that
+            the right tools can unlock anyone's potential.
+          </p>
+          <p class="about-extra">
+            Our platform combines cutting-edge technology with a human-centered design to create
+            learning experiences that are engaging, effective, and enjoyable. From complete
+            beginners to seasoned professionals, LearnHub has something for every stage of your journey.
+          </p>
+          <div class="about-tags">
+            <span class="about-tag">🌍 Global Reach</span>
+            <span class="about-tag">📱 Mobile Ready</span>
+            <span class="about-tag">🔒 Secure Platform</span>
+            <span class="about-tag">💳 Flexible Pricing</span>
+          </div>
+          <a href="signup.html" class="btn btn-primary about-cta">Join the Community →</a>
+        </div>
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="about-card-item">
+              <div class="about-mini-label">Total Students</div>
+              <div class="about-mini-val">50,247</div>
+              <div class="about-bar"><div class="about-bar-fill" style="width:82%"></div></div>
+            </div>
+            <div class="about-card-item">
+              <div class="about-mini-label">Completion Rate</div>
+              <div class="about-mini-val">87%</div>
+              <div class="about-bar"><div class="about-bar-fill" style="width:87%"></div></div>
+            </div>
+            <div class="about-card-item">
+              <div class="about-mini-label">Avg. Satisfaction</div>
+              <div class="about-mini-val">4.9 ⭐</div>
+              <div class="about-bar"><div class="about-bar-fill" style="width:98%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM / VALUES -->
+  <section class="section features-section">
+    <div class="section-inner">
+      <div class="section-label">Our Values</div>
+      <h2 class="section-title">What Drives Us</h2>
+      <p class="section-desc">The core principles behind everything we build.</p>
+      <div class="features-grid" style="margin-top:48px">
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-1">🎯</div>
+          <h3 class="feature-title">Learner First</h3>
+          <p class="feature-desc">Every decision we make starts with the learner. Your success is our success.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-2">🌍</div>
+          <h3 class="feature-title">Accessibility</h3>
+          <p class="feature-desc">Education should be available to everyone regardless of location, background, or budget.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-3">💡</div>
+          <h3 class="feature-title">Innovation</h3>
+          <p class="feature-desc">We continuously push boundaries to create the best possible learning experience.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-4">🤝</div>
+          <h3 class="feature-title">Community</h3>
+          <p class="feature-desc">Learning is better together. We foster collaboration and mutual growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MILESTONES -->
+  <section class="section" style="text-align:center">
+    <div class="section-inner">
+      <div class="section-label">Milestones</div>
+      <h2 class="section-title">Our Journey So Far</h2>
+      <div class="hero-stats" style="margin-top:48px">
+        <div class="hero-stat">
+          <div class="hero-stat-num">2020</div>
+          <div class="hero-stat-label">Year Founded</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">50K+</div>
+          <div class="hero-stat-label">Active Students</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">1,200+</div>
+          <div class="hero-stat-label">Expert Courses</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">120+</div>
+          <div class="hero-stat-label">Countries Reached</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">200+</div>
+          <div class="hero-stat-label">Instructors</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="section-inner">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="nav-logo footer-logo">
+            <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>LearnHub
+          </div>
+          <p>Empowering learners worldwide with accessible, expert-led education on a modern platform.</p>
+          <div class="social-icons">
+            <div class="social-icon">𝕏</div>
+            <div class="social-icon">in</div>
+            <div class="social-icon">f</div>
+            <div class="social-icon">▶</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="features.html">Features</a>
+          <a href="signup.html">Pricing</a>
+          <a href="signup.html">For Teams</a>
+          <a href="features.html">Certificates</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="about.html">Careers</a>
+          <a href="about.html">Blog</a>
+          <a href="about.html">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="contact.html">Help Center</a>
+          <a href="contact.html">Privacy Policy</a>
+          <a href="contact.html">Terms of Service</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 LearnHub. All rights reserved.</p>
+        <p>Made with ❤️ for learners worldwide</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu(el) { el.classList.toggle('open'); }
+  </script>
+</body>
+</html>

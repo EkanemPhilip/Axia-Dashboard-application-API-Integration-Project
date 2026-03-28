@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnHub – Modern Learning Dashboard</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Toast Container -->
+  <div id="toast"></div>
+
+  <!-- Sidebar Overlay (mobile) -->
+  <div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+
+
+  <!-- ═══════════════════════════
+       LANDING PAGE
+  ═══════════════════════════════ -->
+  <div class="page active" id="page-landing">
+
+    <!-- NAVBAR -->
+    <nav class="nav">
+      <a href="index.html" class="nav-logo" style="text-decoration:none">
+        <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+        LearnHub
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-active">Home</a>
+        <a href="features.html">Features</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a href="login.html" class="btn btn-ghost">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign Up</a>
+        <div class="hamburger" onclick="toggleMobileMenu(this)">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-blob hero-blob-1"></div>
+        <div class="hero-blob hero-blob-2"></div>
+        <div class="hero-blob hero-blob-3"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-badge">🚀 The future of online learning is here</div>
+        <h1 class="hero-title">Learn Without<br /><span>Limits</span></h1>
+        <p class="hero-desc">
+          Discover thousands of expert-led courses. Build real skills, earn certificates,
+          and advance your career — all in one modern platform.
+        </p>
+        <div class="hero-cta">
+          <a href="signup.html" class="btn btn-primary btn-lg">🎯 Get Started Free</a>
+          <a href="login.html" class="btn btn-outline btn-lg">Browse Courses</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num">50K+</div>
+            <div class="hero-stat-label">Active Students</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">1,200+</div>
+            <div class="hero-stat-label">Expert Courses</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">98%</div>
+            <div class="hero-stat-label">Satisfaction Rate</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">120+</div>
+            <div class="hero-stat-label">Countries Reached</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section features-section" id="features">
+      <div class="section-inner">
+        <div class="section-label">Why LearnHub</div>
+        <h2 class="section-title">Everything You Need to<br />Succeed</h2>
+        <p class="section-desc">A modern learning experience built around your goals, pace, and schedule.</p>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon feature-icon-1">🎓</div>
+            <h3 class="feature-title">Expert-Led Courses</h3>
+            <p class="feature-desc">Learn from industry professionals with real-world experience. Every course is vetted for quality and relevance.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon feature-icon-2">⚡</div>
+            <h3 class="feature-title">Learn at Your Pace</h3>
+            <p class="feature-desc">Access content anytime, anywhere. Pause, rewind, and revisit lessons as many times as you need.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon feature-icon-3">🏆</div>
+            <h3 class="feature-title">Earn Certificates</h3>
+            <p class="feature-desc">Get recognized for your skills. Share certificates on LinkedIn and boost your career prospects.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon feature-icon-4">🤝</div>
+            <h3 class="feature-title">Community Support</h3>
+            <p class="feature-desc">Join a vibrant community of learners. Ask questions, share projects, and grow together.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <div class="about-inner">
+          <div class="about-text">
+            <div class="section-label">About LearnHub</div>
+            <h2 class="section-title">Built for the<br />Modern Learner</h2>
+            <p class="section-desc">
+              LearnHub was founded with a simple mission: make world-class education accessible
+              to everyone, everywhere. We believe that learning is a lifelong journey and that
+              the right tools can unlock anyone's potential.
+            </p>
+            <p class="about-extra">
+              Our platform combines cutting-edge technology with a human-centered design to create
+              learning experiences that are engaging, effective, and enjoyable. From complete
+              beginners to seasoned professionals, LearnHub has something for every stage of your journey.
+            </p>
+            <div class="about-tags">
+              <span class="about-tag">🌍 Global Reach</span>
+              <span class="about-tag">📱 Mobile Ready</span>
+              <span class="about-tag">🔒 Secure Platform</span>
+              <span class="about-tag">💳 Flexible Pricing</span>
+            </div>
+            <a href="signup.html" class="btn btn-primary about-cta">Join the Community →</a>
+          </div>
+          <div class="about-visual">
+            <div class="about-card-stack">
+              <div class="about-card-item">
+                <div class="about-mini-label">Total Students</div>
+                <div class="about-mini-val">50,247</div>
+                <div class="about-bar"><div class="about-bar-fill" style="width:82%"></div></div>
+              </div>
+              <div class="about-card-item">
+                <div class="about-mini-label">Completion Rate</div>
+                <div class="about-mini-val">87%</div>
+                <div class="about-bar"><div class="about-bar-fill" style="width:87%"></div></div>
+              </div>
+              <div class="about-card-item">
+                <div class="about-mini-label">Avg. Satisfaction</div>
+                <div class="about-mini-val">4.9 ⭐</div>
+                <div class="about-bar"><div class="about-bar-fill" style="width:98%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+      <div class="section-inner">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <div class="nav-logo footer-logo">
+              <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>LearnHub
+            </div>
+            <p>Empowering learners worldwide with accessible, expert-led education on a modern platform.</p>
+            <div class="social-icons">
+              <div class="social-icon">𝕏</div>
+              <div class="social-icon">in</div>
+              <div class="social-icon">f</div>
+              <div class="social-icon">▶</div>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Platform</h4>
+            <a href="features.html">Features</a>
+            <a href="signup.html">Pricing</a>
+            <a href="signup.html">For Teams</a>
+            <a href="features.html">Certificates</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="about.html">About Us</a>
+            <a href="about.html">Careers</a>
+            <a href="about.html">Blog</a>
+            <a href="about.html">Press</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="contact.html">Help Center</a>
+            <a href="contact.html">Privacy Policy</a>
+            <a href="contact.html">Terms of Service</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 LearnHub. All rights reserved.</p>
+          <p>Made with ❤️ for learners worldwide</p>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /page-landing -->
+
+
+  <!-- ═══════════════════════════
+       LOGIN PAGE
+  ═══════════════════════════════ -->
+  <div class="page" id="page-login">
+    <div class="auth-page">
+      <div class="auth-visual">
+        <div class="auth-visual-blob auth-visual-blob-1"></div>
+        <div class="auth-visual-blob auth-visual-blob-2"></div>
+        <div class="auth-visual-content">
+          <div class="nav-logo auth-logo">
+            <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>LearnHub
+          </div>
+          <h2>Welcome back to your<br />learning journey</h2>
+          <p>Thousands of students are learning right now. Join them and continue building your skills.</p>
+          <div class="auth-testimonial">
+            <p>"LearnHub transformed my career. I went from a complete beginner to a full-stack developer in under a year."</p>
+            <div class="auth-testimonial-author">
+              <div class="auth-avatar">AM</div>
+              <div class="auth-author-info">
+                <strong>Amaka Obi</strong>
+                <small>Full-Stack Developer, Lagos</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="auth-form-side">
+        <div class="auth-form-box">
+          <h1>Sign in</h1>
+          <p class="auth-sub">Enter your credentials to access your dashboard</p>
+          <div class="form-group">
+            <label class="form-label" for="loginEmail">Email Address</label>
+            <div class="input-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+              <input class="form-input" type="email" id="loginEmail" placeholder="you@example.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="loginPassword">Password</label>
+            <div class="input-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><circle cx="12" cy="16" r="1"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <input class="form-input" type="password" id="loginPassword" placeholder="••••••••" />
+            </div>
+          </div>
+          <div class="checkbox-row">
+            <label class="checkbox-label">
+              <input type="checkbox" id="rememberMe" /> Remember me
+            </label>
+            <span class="auth-link" onclick="window.location.href='forgot.html'">Forgot password?</span>
+          </div>
+          <button class="btn btn-primary btn-full btn-lg" onclick="handleLogin()" id="loginBtn">Sign In</button>
+          <p class="auth-footer-text">
+            Don't have an account?
+            <a href="signup.html" class="auth-link"> Sign Up</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div><!-- /page-login -->
+
+
+  <!-- ═══════════════════════════
+       SIGN UP PAGE
+  ═══════════════════════════════ -->
+  <div class="page" id="page-signup">
+    <div class="auth-page">
+      <div class="auth-visual">
+        <div class="auth-visual-blob auth-visual-blob-1"></div>
+        <div class="auth-visual-blob auth-visual-blob-2"></div>
+        <div class="auth-visual-content">
+          <div class="nav-logo auth-logo">
+            <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>LearnHub
+          </div>
+          <h2>Start your learning<br />journey today</h2>
+          <p>Join over 50,000 learners who are transforming their careers with LearnHub.</p>
+          <ul class="auth-perks">
+            <li>Access 1,200+ expert courses</li>
+            <li>Get certified and recognized</li>
+            <li>Learn at your own pace</li>
+            <li>30-day money-back guarantee</li>
+          </ul>
+        </div>
+      </div>
+      <div class="auth-form-side">
+        <div class="auth-form-box">
+          <h1>Create account</h1>
+          <p class="auth-sub">Join thousands of learners today</p>
+          <div class="form-group">
+            <label class="form-label" for="signupName">Full Name</label>
+            <div class="input-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+              <input class="form-input" type="text" id="signupName" placeholder="John Doe" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="signupEmail">Email Address</label>
+            <div class="input-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+              <input class="form-input" type="email" id="signupEmail" placeholder="you@example.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="signupPassword">Password</label>
+            <div class="input-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <input class="form-input" type="password" id="signupPassword" placeholder="Min. 6 characters" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="signupConfirm">Confirm Password</label>
+            <div class="input-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <input class="form-input" type="password" id="signupConfirm" placeholder="Repeat password" />
+            </div>
+          </div>
+          <button class="btn btn-primary btn-full btn-lg" onclick="handleSignup()" id="signupBtn">Create Account</button>
+          <p class="auth-footer-text">
+            Already have an account?
+            <a href="login.html" class="auth-link"> Sign In</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div><!-- /page-signup -->
+
+
+  <!-- ═══════════════════════════
+       FORGOT PASSWORD PAGE
+  ═══════════════════════════════ -->
+  <div class="page" id="page-forgot">
+    <div class="auth-page">
+      <div class="auth-visual">
+        <div class="auth-visual-blob auth-visual-blob-1"></div>
+        <div class="auth-visual-blob auth-visual-blob-2"></div>
+        <div class="auth-visual-content">
+          <div class="nav-logo auth-logo">
+            <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>LearnHub
+          </div>
+          <h2>Password recovery<br />made simple</h2>
+          <p>We'll send you a reset link so you can get back to learning in minutes.</p>
+        </div>
+      </div>
+      <div class="auth-form-side">
+        <div class="auth-form-box">
+          <div class="forgot-icon">🔑</div>
+          <h1>Reset Password</h1>
+          <p class="auth-sub">Enter your email and we'll send you instructions to reset your password</p>
+          <div class="success-box" id="resetSuccess">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <p>Reset instructions sent! Check your email inbox and follow the link to reset your password.</p>
+          </div>
+          <div id="resetForm">
+            <div class="form-group">
+              <label class="form-label" for="resetEmail">Email Address</label>
+              <div class="input-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+                <input class="form-input" type="email" id="resetEmail" placeholder="you@example.com" />
+              </div>
+            </div>
+            <button class="btn btn-primary btn-full btn-lg" onclick="handleReset()" id="resetBtn">Send Reset Link</button>
+          </div>
+          <p class="auth-footer-text">
+            Remember your password?
+            <a href="login.html" class="auth-link"> Sign In</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div><!-- /page-forgot -->
+
+
+  <!-- ═══════════════════════════
+       DASHBOARD PAGE
+  ═══════════════════════════════ -->
+  <div class="page" id="page-dashboard">
+    <div class="dashboard-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+          <span class="sidebar-brand">LearnHub</span>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="index.html" class="sidebar-item sidebar-home" style="margin-bottom:12px;color:var(--accent);">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Back to Home
+          </a>
+          <div class="sidebar-section-label">Main</div>
+          <div class="sidebar-item active" onclick="showDashSection('dashboard', this)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Dashboard
+          </div>
+          <div class="sidebar-item" onclick="showDashSection('courses', this)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            Courses
+            <span class="badge">12</span>
+          </div>
+          <div class="sidebar-item" onclick="showDashSection('progress', this)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            My Progress
+          </div>
+          <div class="sidebar-item" onclick="showDashSection('assignments', this)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            Assignments
+          </div>
+          <div class="sidebar-section-label">Account</div>
+          <div class="sidebar-item" onclick="showDashSection('profile', this)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            Profile
+          </div>
+          <div class="sidebar-item" onclick="showDashSection('settings', this)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41A8 8 0 1 0 20 12h-2"/></svg>
+            Settings
+          </div>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user" onclick="handleLogout()">
+            <div class="user-avatar" id="sidebarAvatar">U</div>
+            <div class="user-info">
+              <div class="user-name" id="sidebarName">User</div>
+              <small>Log out →</small>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <div class="main-content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <div class="mobile-menu-btn" onclick="openSidebar()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </div>
+            <div class="topbar-search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              <input type="text" placeholder="Search courses..." oninput="filterCourses(this.value)" />
+            </div>
+          </div>
+          <div class="topbar-actions">
+            <div class="icon-btn notif-dot">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            </div>
+            <div class="user-avatar user-avatar-lg" id="topbarAvatar">U</div>
+            <div class="topbar-user-info">
+              <div class="topbar-name" id="topbarName">User</div>
+              <div class="topbar-email" id="topbarEmail">user@email.com</div>
+            </div>
+          </div>
+        </header>
+
+        <div class="content-area">
+
+          <!-- ══════ DASHBOARD SECTION ══════ -->
+          <div class="dash-section active" id="section-dashboard">
+            <div class="page-header">
+              <h1 id="dashGreeting">Welcome back! 👋</h1>
+              <p>Here's what's trending in courses today</p>
+            </div>
+
+            <!-- STATS -->
+            <div class="stats-row">
+              <div class="stat-card" onclick="showEnrolledCourses()" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-amber">📚</div>
+                  <span class="stat-change up">+12%</span>
+                </div>
+                <div class="stat-num">12</div>
+                <div class="stat-label">Enrolled Courses</div>
+              </div>
+              <div class="stat-card" onclick="showCompletedCourses()" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-purple">⭐</div>
+                  <span class="stat-change up">+5%</span>
+                </div>
+                <div class="stat-num">4</div>
+                <div class="stat-label">Completed</div>
+              </div>
+              <div class="stat-card" onclick="showCertificates()" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-green">🏆</div>
+                  <span class="stat-change up">+2</span>
+                </div>
+                <div class="stat-num">3</div>
+                <div class="stat-label">Certificates</div>
+              </div>
+              <div class="stat-card" onclick="showLearningHours()" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-orange">⏱</div>
+                  <span class="stat-change down">-3h</span>
+                </div>
+                <div class="stat-num">48h</div>
+                <div class="stat-label">Learning Hours</div>
+              </div>
+            </div>
+
+            <!-- STAT DETAIL SECTIONS -->
+            <div id="enrolledCoursesSection" style="display:none;margin-bottom:32px">
+              <div class="section-header">
+                <h2>Enrolled Courses 📚</h2>
+                <button class="btn btn-outline" onclick="hideStatSections()" style="font-size:13px;padding:8px 16px">← Back</button>
+              </div>
+              <div id="enrolledCoursesGrid" class="courses-grid"></div>
+            </div>
+
+            <div id="completedCoursesSection" style="display:none;margin-bottom:32px">
+              <div class="section-header">
+                <h2>Completed Courses ✅</h2>
+                <button class="btn btn-outline" onclick="hideStatSections()" style="font-size:13px;padding:8px 16px">← Back</button>
+              </div>
+              <div id="completedCoursesGrid" class="courses-grid"></div>
+            </div>
+
+            <div id="certificatesSection" style="display:none;margin-bottom:32px">
+              <div class="section-header">
+                <h2>My Certificates 🏆</h2>
+                <button class="btn btn-outline" onclick="hideStatSections()" style="font-size:13px;padding:8px 16px">← Back</button>
+              </div>
+              <div id="certificatesList"></div>
+            </div>
+
+            <div id="learningHoursSection" style="display:none;margin-bottom:32px">
+              <div class="section-header">
+                <h2>Learning Hours ⏱</h2>
+                <button class="btn btn-outline" onclick="hideStatSections()" style="font-size:13px;padding:8px 16px">← Back</button>
+              </div>
+              <div id="learningHoursList"></div>
+            </div>
+
+            <div id="recentCoursesSection">
+            <div class="section-header">
+              <h2>Recent Courses</h2>
+              <button class="btn btn-outline" onclick="showDashSection('courses')" style="font-size:13px;padding:8px 16px">View All →</button>
+            </div>
+            <div id="recentCoursesGrid" class="courses-grid"></div>
+            </div><!-- /recentCoursesSection -->
+          </div>
+
+          <!-- ══════ COURSES SECTION ══════ -->
+          <div class="dash-section" id="section-courses">
+            <div class="page-header">
+              <h1>Browse Courses 📚</h1>
+              <p>Explore our full catalog of expert-led courses</p>
+            </div>
+
+            <div class="section-header">
+              <h2>All Courses</h2>
+              <div class="filter-tabs">
+                <button class="filter-tab active" onclick="setFilter(this,'all')">All</button>
+                <button class="filter-tab" onclick="setFilter(this,'web')">Web Dev</button>
+                <button class="filter-tab" onclick="setFilter(this,'data')">Data Science</button>
+                <button class="filter-tab" onclick="setFilter(this,'mobile')">Mobile</button>
+                <button class="filter-tab" onclick="setFilter(this,'design')">Design</button>
+                <button class="filter-tab" onclick="setFilter(this,'cloud')">Cloud</button>
+                <button class="filter-tab" onclick="setFilter(this,'cyber')">Security</button>
+                <button class="filter-tab" onclick="setFilter(this,'business')">Business</button>
+              </div>
+            </div>
+
+            <div id="coursesContainer">
+              <div class="loading-grid" id="loadingGrid">
+                <div class="skeleton"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line shorter"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line shorter"></div></div></div>
+                <div class="skeleton"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line shorter"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line shorter"></div></div></div>
+                <div class="skeleton"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line shorter"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line shorter"></div></div></div>
+                <div class="skeleton"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line shorter"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line shorter"></div></div></div>
+                <div class="skeleton"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line shorter"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line shorter"></div></div></div>
+                <div class="skeleton"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line shorter"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line shorter"></div></div></div>
+                <div class="skeleton"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line shorter"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line shorter"></div></div></div>
+                <div class="skeleton"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line shorter"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line shorter"></div></div></div>
+              </div>
+              <div class="courses-grid" id="coursesGrid" style="display:none"></div>
+            </div>
+          </div>
+
+          <!-- ══════ MY PROGRESS SECTION ══════ -->
+          <div class="dash-section" id="section-progress">
+            <div class="page-header">
+              <h1>My Progress 📊</h1>
+              <p>Track your learning journey and achievements</p>
+            </div>
+
+            <div class="stats-row">
+              <div class="stat-card" onclick="showProgressFilter('all')" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-amber">📚</div>
+                </div>
+                <div class="stat-num">12</div>
+                <div class="stat-label">Enrolled Courses</div>
+              </div>
+              <div class="stat-card" onclick="showProgressFilter('completed')" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-green">✅</div>
+                </div>
+                <div class="stat-num">4</div>
+                <div class="stat-label">Completed</div>
+              </div>
+              <div class="stat-card" onclick="showProgressFilter('inprogress')" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-purple">🔄</div>
+                </div>
+                <div class="stat-num">8</div>
+                <div class="stat-label">In Progress</div>
+              </div>
+              <div class="stat-card" onclick="showProgressFilter('hours')" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-orange">⏱</div>
+                </div>
+                <div class="stat-num">48h</div>
+                <div class="stat-label">Total Learning Hours</div>
+              </div>
+            </div>
+
+            <!-- PROGRESS DETAIL SECTIONS -->
+            <div id="progressDetailSection" style="display:none;margin-bottom:24px">
+              <div class="section-header">
+                <h2 id="progressDetailTitle">Filtered View</h2>
+                <button class="btn btn-outline" onclick="hideProgressDetail()" style="font-size:13px;padding:8px 16px">← Back</button>
+              </div>
+              <div id="progressDetailContent"></div>
+            </div>
+
+            <div id="progressDefaultContent">
+            <h2 style="font-size:19px;font-weight:700;margin-bottom:20px">Course Progress</h2>
+
+            <div class="progress-list">
+              <div class="progress-item card">
+                <div class="progress-item-header">
+                  <div class="progress-item-icon">💻</div>
+                  <div class="progress-item-info">
+                    <h3>Web Development Bootcamp</h3>
+                    <p>12 of 24 lessons completed</p>
+                  </div>
+                  <span class="progress-pct">50%</span>
+                </div>
+                <div class="progress-bar-track"><div class="progress-bar-fill" style="width:50%"></div></div>
+              </div>
+              <div class="progress-item card">
+                <div class="progress-item-header">
+                  <div class="progress-item-icon">🎨</div>
+                  <div class="progress-item-info">
+                    <h3>UI/UX Design Fundamentals</h3>
+                    <p>18 of 20 lessons completed</p>
+                  </div>
+                  <span class="progress-pct">90%</span>
+                </div>
+                <div class="progress-bar-track"><div class="progress-bar-fill" style="width:90%"></div></div>
+              </div>
+              <div class="progress-item card">
+                <div class="progress-item-header">
+                  <div class="progress-item-icon">📱</div>
+                  <div class="progress-item-info">
+                    <h3>Mobile App Development</h3>
+                    <p>5 of 30 lessons completed</p>
+                  </div>
+                  <span class="progress-pct">17%</span>
+                </div>
+                <div class="progress-bar-track"><div class="progress-bar-fill" style="width:17%"></div></div>
+              </div>
+              <div class="progress-item card">
+                <div class="progress-item-header">
+                  <div class="progress-item-icon">🐍</div>
+                  <div class="progress-item-info">
+                    <h3>Python for Data Science</h3>
+                    <p>15 of 15 lessons completed</p>
+                  </div>
+                  <span class="progress-pct">100%</span>
+                </div>
+                <div class="progress-bar-track"><div class="progress-bar-fill complete" style="width:100%"></div></div>
+              </div>
+            </div>
+            </div><!-- /progressDefaultContent -->
+          </div>
+
+          <!-- ══════ ASSIGNMENTS SECTION ══════ -->
+          <div class="dash-section" id="section-assignments">
+            <div class="page-header">
+              <h1>Assignments ✏️</h1>
+              <p>View and manage your course assignments</p>
+            </div>
+
+            <div class="stats-row" style="grid-template-columns: repeat(3, 1fr)">
+              <div class="stat-card" onclick="showAssignmentFilter('pending')" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-orange">📝</div>
+                </div>
+                <div class="stat-num">5</div>
+                <div class="stat-label">Pending</div>
+              </div>
+              <div class="stat-card" onclick="showAssignmentFilter('submitted')" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-green">✅</div>
+                </div>
+                <div class="stat-num">18</div>
+                <div class="stat-label">Submitted</div>
+              </div>
+              <div class="stat-card" onclick="showAssignmentFilter('graded')" style="cursor:pointer">
+                <div class="stat-card-top">
+                  <div class="stat-icon stat-icon-purple">⭐</div>
+                </div>
+                <div class="stat-num">A</div>
+                <div class="stat-label">Avg. Grade</div>
+              </div>
+            </div>
+
+            <!-- ASSIGNMENT DETAIL SECTIONS -->
+            <div id="assignmentDetailSection" style="display:none;margin-bottom:24px">
+              <div class="section-header">
+                <h2 id="assignmentDetailTitle">Filtered View</h2>
+                <button class="btn btn-outline" onclick="hideAssignmentDetail()" style="font-size:13px;padding:8px 16px">← Back</button>
+              </div>
+              <div id="assignmentDetailContent" class="assignments-list"></div>
+            </div>
+
+            <div id="assignmentDefaultContent">
+            <h2 style="font-size:19px;font-weight:700;margin-bottom:20px">Upcoming Assignments</h2>
+
+            <div class="assignments-list">
+              <div class="assignment-item card">
+                <div class="assignment-status pending"></div>
+                <div class="assignment-info">
+                  <h3>Build a Landing Page</h3>
+                  <p>Web Development Bootcamp</p>
+                </div>
+                <div class="assignment-meta">
+                  <span class="assignment-due">Due: Apr 5, 2026</span>
+                  <span class="badge-pill pending-pill">Pending</span>
+                </div>
+              </div>
+              <div class="assignment-item card">
+                <div class="assignment-status pending"></div>
+                <div class="assignment-info">
+                  <h3>Design a Mobile App Wireframe</h3>
+                  <p>UI/UX Design Fundamentals</p>
+                </div>
+                <div class="assignment-meta">
+                  <span class="assignment-due">Due: Apr 8, 2026</span>
+                  <span class="badge-pill pending-pill">Pending</span>
+                </div>
+              </div>
+              <div class="assignment-item card">
+                <div class="assignment-status submitted"></div>
+                <div class="assignment-info">
+                  <h3>Data Analysis with Pandas</h3>
+                  <p>Python for Data Science</p>
+                </div>
+                <div class="assignment-meta">
+                  <span class="assignment-due">Submitted: Mar 25, 2026</span>
+                  <span class="badge-pill submitted-pill">Submitted</span>
+                </div>
+              </div>
+              <div class="assignment-item card">
+                <div class="assignment-status graded"></div>
+                <div class="assignment-info">
+                  <h3>REST API Project</h3>
+                  <p>Web Development Bootcamp</p>
+                </div>
+                <div class="assignment-meta">
+                  <span class="assignment-due">Grade: A+</span>
+                  <span class="badge-pill graded-pill">Graded</span>
+                </div>
+              </div>
+              <div class="assignment-item card">
+                <div class="assignment-status pending"></div>
+                <div class="assignment-info">
+                  <h3>Build a Flutter Todo App</h3>
+                  <p>Mobile App Development</p>
+                </div>
+                <div class="assignment-meta">
+                  <span class="assignment-due">Due: Apr 15, 2026</span>
+                  <span class="badge-pill pending-pill">Pending</span>
+                </div>
+              </div>
+            </div>
+            </div><!-- /assignmentDefaultContent -->
+          </div>
+
+          <!-- ══════ PROFILE SECTION ══════ -->
+          <div class="dash-section" id="section-profile">
+            <div class="page-header">
+              <h1>My Profile 👤</h1>
+              <p>Manage your personal information</p>
+            </div>
+
+            <div class="profile-layout">
+              <div class="profile-card card">
+                <div class="profile-banner"></div>
+                <div class="profile-avatar-wrap">
+                  <div class="user-avatar profile-avatar-lg" id="profileAvatar">U</div>
+                </div>
+                <div class="profile-card-body">
+                  <h2 id="profileName">User</h2>
+                  <p class="profile-email" id="profileEmail">user@email.com</p>
+                  <div class="profile-stats-row">
+                    <div class="profile-stat">
+                      <div class="profile-stat-num">12</div>
+                      <div class="profile-stat-label">Courses</div>
+                    </div>
+                    <div class="profile-stat">
+                      <div class="profile-stat-num">4</div>
+                      <div class="profile-stat-label">Completed</div>
+                    </div>
+                    <div class="profile-stat">
+                      <div class="profile-stat-num">3</div>
+                      <div class="profile-stat-label">Certificates</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="profile-details card">
+                <h3>Personal Information</h3>
+                <div class="profile-form">
+                  <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input class="form-input" type="text" id="profileNameInput" placeholder="Your name" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Email Address</label>
+                    <input class="form-input" type="email" id="profileEmailInput" placeholder="Your email" disabled />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Bio</label>
+                    <textarea class="form-input" id="profileBio" rows="3" placeholder="Tell us about yourself..."></textarea>
+                  </div>
+                  <button class="btn btn-primary" onclick="toast('Profile updated! ✅')">Save Changes</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══════ SETTINGS SECTION ══════ -->
+          <div class="dash-section" id="section-settings">
+            <div class="page-header">
+              <h1>Settings ⚙️</h1>
+              <p>Manage your account preferences</p>
+            </div>
+
+            <div class="settings-list">
+              <div class="settings-group card">
+                <h3>Notifications</h3>
+                <div class="setting-row">
+                  <div class="setting-info">
+                    <h4>Email Notifications</h4>
+                    <p>Receive course updates and announcements via email</p>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked />
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                <div class="setting-row">
+                  <div class="setting-info">
+                    <h4>Assignment Reminders</h4>
+                    <p>Get reminded about upcoming assignment deadlines</p>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked />
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                <div class="setting-row">
+                  <div class="setting-info">
+                    <h4>Course Recommendations</h4>
+                    <p>Receive personalized course suggestions</p>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" />
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="settings-group card">
+                <h3>Appearance</h3>
+                <div class="setting-row">
+                  <div class="setting-info">
+                    <h4>Dark Mode</h4>
+                    <p>Use dark theme across the platform</p>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" id="darkModeToggle" checked onchange="toggleTheme()" />
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                <div class="setting-row">
+                  <div class="setting-info">
+                    <h4>Compact View</h4>
+                    <p>Show more content with reduced spacing</p>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" />
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="settings-group card">
+                <h3>Account</h3>
+                <div class="setting-row">
+                  <div class="setting-info">
+                    <h4>Change Password</h4>
+                    <p>Update your account password</p>
+                  </div>
+                  <button class="btn btn-outline" onclick="toast('Password change email sent! 📧')" style="font-size:13px;padding:8px 16px">Change</button>
+                </div>
+                <div class="setting-row">
+                  <div class="setting-info">
+                    <h4>Delete Account</h4>
+                    <p>Permanently delete your account and all data</p>
+                  </div>
+                  <button class="btn btn-danger" onclick="toast('Please contact support to delete your account', 'error')" style="font-size:13px;padding:8px 16px">Delete</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /content-area -->
+      </div><!-- /main-content -->
+
+    </div>
+  </div><!-- /page-dashboard -->
+
+
+  <!-- ═══════════════════════════
+       COURSE DETAIL PAGE
+  ═══════════════════════════════ -->
+  <div class="page" id="page-detail">
+    <div class="dashboard-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar" id="sidebarDetail">
+        <div class="sidebar-header">
+          <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+          <span class="sidebar-brand">LearnHub</span>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="index.html" class="sidebar-item sidebar-home" style="margin-bottom:12px;color:var(--accent);">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Back to Home
+          </a>
+          <div class="sidebar-section-label">Main</div>
+          <div class="sidebar-item" onclick="showPage('dashboard')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Dashboard
+          </div>
+          <div class="sidebar-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            Course Detail
+          </div>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user" onclick="handleLogout()">
+            <div class="user-avatar" id="sidebarDetailAvatar">U</div>
+            <div class="user-info">
+              <div class="user-name" id="sidebarDetailName">User</div>
+              <small>Log out →</small>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <div class="main-content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <div class="mobile-menu-btn" onclick="openSidebarDetail()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </div>
+            <span class="topbar-breadcrumb">Course Detail</span>
+          </div>
+          <div class="topbar-actions">
+            <div class="user-avatar user-avatar-lg" id="detailTopAvatar">U</div>
+          </div>
+        </header>
+
+        <!-- Detail content injected by JS -->
+        <div class="content-area" id="detailContent">
+          <div class="detail-back" onclick="showPage('dashboard')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            Back to Dashboard
+          </div>
+        </div>
+
+      </div><!-- /main-content -->
+    </div>
+  </div><!-- /page-detail -->
+
+
+  <!-- JavaScript -->
+  <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reset Password – LearnHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="subpage subpage-login">
+
+  <!-- Toast Container -->
+  <div id="toast"></div>
+
+  <div class="auth-page">
+    <div class="auth-visual">
+      <div class="auth-visual-blob auth-visual-blob-1"></div>
+      <div class="auth-visual-blob auth-visual-blob-2"></div>
+      <div class="auth-visual-content">
+        <a href="index.html" class="nav-logo auth-logo" style="text-decoration:none">
+          <div class="nav-logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>LearnHub
+        </a>
+        <h2>Password recovery<br />made simple</h2>
+        <p>We'll send you a reset link so you can get back to learning in minutes.</p>
+      </div>
+    </div>
+    <div class="auth-form-side">
+      <div class="auth-form-box">
+        <div class="forgot-icon">🔑</div>
+        <h1>Reset Password</h1>
+        <p class="auth-sub">Enter your email and we'll send you instructions to reset your password</p>
+        <div class="success-box" id="resetSuccess">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <p>Reset instructions sent! Check your email inbox and follow the link to reset your password.</p>
+        </div>
+        <div id="resetForm">
+          <div class="form-group">
+            <label class="form-label" for="resetEmail">Email Address</label>
+            <div class="input-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+              <input class="form-input" type="email" id="resetEmail" placeholder="you@example.com" />
+            </div>
+          </div>
+          <button class="btn btn-primary btn-full btn-lg" onclick="handleReset()" id="resetBtn">Send Reset Link</button>
+        </div>
+        <p class="auth-footer-text">
+          Remember your password?
+          <a href="login.html" class="auth-link"> Sign In</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toast(msg, type = 'success') {
+      const el = document.createElement('div');
+      el.className = 'toast-msg toast-' + type;
+      el.textContent = msg;
+      document.getElementById('toast').appendChild(el);
+      setTimeout(function() { el.remove(); }, 3500);
+    }
+
+    function isValidEmail(e) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+    }
+
+    function setLoading(btn, on, originalText) {
+      if (on) { btn.disabled = true; btn.innerHTML = '<span class="spinner"></span>'; }
+      else { btn.disabled = false; btn.textContent = originalText; }
+    }
+
+    async function handleReset() {
+      const email = document.getElementById('resetEmail').value.trim();
+      if (!email) { toast('Please enter your email', 'error'); return; }
+      if (!isValidEmail(email)) { toast('Please enter a valid email', 'error'); return; }
+
+      const btn = document.getElementById('resetBtn');
+      setLoading(btn, true);
+
+      try {
+        await fetch('https://simple-crud-backend-6o49.onrender.com/auth/forgot-password', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email })
+        });
+      } catch { }
+
+      setLoading(btn, false, 'Send Reset Link');
+      document.getElementById('resetForm').style.display = 'none';
+      document.getElementById('resetSuccess').classList.add('show');
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') handleReset();
+    });
+  </script>
+</body>
+</html>
